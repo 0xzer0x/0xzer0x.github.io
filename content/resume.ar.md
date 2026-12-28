@@ -31,15 +31,6 @@ hideMeta: true
 
 {{% /job %}}
 
-## {{< vcenterico fas diagram-project >}} المشاريع
-
-{{% job company="منصة مقرأة النيل" title="منصة مجتمع قرآني تعين طلاب الجامعة" from="فبراير 2025" to="الآن" %}}
-
-- هندست عنقود K3s للإنتاج باستخدام Kustomize وArgoCD وcert-manager وTraefik وSealed Secrets وTailscale.
-- أتمتّ دورة تسليم البرمجيات بالكامل عبر 5 خطوط GitHub Actions، تنقل الشيفرة من طلب الدمج إلى حاويات إنتاجية مختبرة ومُرقّمة الإصدار ومنشورة بشكل آمن.
-
-{{% /job %}}
-
 ## {{< vcenterico fas graduation-cap >}} التعليم
 
 {{% job company="جامعة النيل" title="بكالوريوس علوم الحاسب" from="سبتمبر 2022" to="يونيو 2026" location="الجيزة، مصر" %}}

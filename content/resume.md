@@ -31,15 +31,6 @@ An engineer at heart with a passion for automation, cloud infrastructure, and sc
 
 {{% /job %}}
 
-## {{< vcenterico fas diagram-project >}} Projects
-
-{{% job company="Nile Quran Community Platform" title="Quran-centered community platform helping university students" from="Feb 2025" to="Present" %}}
-
-- Engineered the production K3s cluster with Kustomize, ArgoCD, cert-manager, Traefik, Sealed Secrets, and Tailscale.
-- Automated the full software delivery lifecycle with 5 GitHub Actions pipelines, taking code from pull request to tested, versioned, and securely deployed production containers.
-
-{{% /job %}}
-
 ## {{< vcenterico fas graduation-cap >}} Education
 
 {{% job company="Nile University" title="B.Sc. in Computer Science" from="Sep 2022" to="Jun 2026" location="Giza, Egypt" %}}
