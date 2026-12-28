@@ -12,10 +12,10 @@ hideMeta: true
 
 {{% job title="مهندس DevOps" company="ثاندر" from="مايو 2026" to="الآن" location="القاهرة، مصر" %}}
 
+- مهّدت الطريق لإطلاق ثاندر في السوق السعودية (تداول) ببناء بيئة Staging الوحيدة داخل المملكة على Huawei Cloud خلال 7 أسابيع، وجهّزت CCE Turbo وPostgreSQL وRedis وRabbitMQ وSQL Server باستخدام Terraform مع شبكات VPN عالية الإتاحة (Site-to-Site) إلى حسابَي AWS.
 - أتمتّ إصدار وتجديد شهادات TLS عبر 6 حسابات AWS وشبكة Cloudflare، واستبدلت نُسخها المحفوظة في أكثر من 5 مواضع بخط GitOps مع مراقبة لمواعيد انتهائها؛ وسلّمت الحل قبل أسبوعين من موعد انتهاء حتمي، مما ألغى التجديدات اليدوية المدفوعة.
 - صمّمت ونفّذت حلًا للمصادقة مع AWS بصلاحيات دقيقة لعناقيد Outposts المحلية، يجمع بين IAM Roles Anywhere وcert-manager وSPIFFE، ونقلت 6 أحمال عمل من استخدام بيانات اعتماد العُقد إلى صلاحيات مخصّصة وفق مبدأ الحد الأدنى من الامتيازات.
 - أنشأت منصة EKS على AWS Outposts لخدمة Thndr Pay، ودمجت 12 مكوّنًا للبنية التحتية عبر GitOps للجاهزية للامتثال لمعيار PCI.
-- أعدت توجيه حركة مرور نظام EGX الإداري عبر مسار دخول جديد يتجاوز مكوّنًا معطوبًا دون أي توقف للخدمة، مما خفّض زمن الاستجابة بنسبة 66%.
 - قدت ترحيل بيئة EGX Staging من البنية التحتية المحلية المعتمدة على K3s وVMs إلى AWS، مع نقل 10 خدمات مصغّرة وأكثر من 7 مكونات ذات حالة إلى EKS وEC2 وRDS وElastiCache خلال شهر واحد.
 
 {{% /job %}}
@@ -56,8 +56,9 @@ hideMeta: true
 
 ## {{< vcenterico fas toolbox >}} المهارات
 
-- **الحاويات وتنسيقها:** Kubernetes، FluxCD، ArgoCD، Docker، Podman، Buildah، Skopeo
-- **السحابة والبنية التحتية ككود:** AWS، Huawei Cloud، Terraform، Packer، Terragrunt
+- **الحاويات وتنسيقها:** Kubernetes، Helm، Kustomize، ArgoCD، FluxCD، Docker، Podman، Buildah
+- **الشبكات والأمان:** Istio، Cloudflare، Cert Manager، SPIFFE، External Secrets، IAM، VPN
+- **السحابة والبنية التحتية ككود:** AWS، Huawei Cloud، Terraform، Terragrunt، Packer
 - **الأنظمة والبرمجة:** Linux، Bash، Python، Go، Ansible، Nix
-- **المراقبة والرصد:** OpenTelemetry، Prometheus، Thanos، Loki، Grafana، Datadog
+- **المراقبة والرصد:** Datadog، Prometheus، Grafana، Loki، Thanos، OpenTelemetry
 - **CI/CD:** GitHub Actions، GitLab CI

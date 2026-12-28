@@ -12,10 +12,10 @@ An engineer at heart with a passion for automation, cloud infrastructure, and sc
 
 {{% job title="DevOps Engineer" company="Thndr" from="May 2026" to="Present" location="Cairo, Egypt" %}}
 
+- Unblocked the Saudi Tadawul launch by building the only in-country staging environment on Huawei Cloud in 7 weeks, provisioning CCE Turbo, PostgreSQL, Redis, RabbitMQ, and SQL Server in Terraform with HA site-to-site VPNs to 2 AWS accounts.
 - Automated TLS certificate issuance and renewal across 6 AWS accounts and the Cloudflare edge, replacing copies in 5+ stores with a GitOps pipeline and expiry monitoring; shipped 2 weeks before a hard expiry, eliminating paid manual renewals.
 - Designed and implemented a fine-grained AWS authentication solution for Outpost local clusters combining IAM Roles Anywhere, cert-manager, and SPIFFE, migrating 6 workloads from using node credentials to dedicated, least-privilege permissions.
 - Built Thndr Pay’s AWS Outposts EKS platform, integrating 12 infrastructure components via GitOps for PCI readiness.
-- Rerouted EGX backoffice traffic via a new ingress path around a faulty component with zero downtime, cutting latency by 66%.
 - Led migration of EGX staging environment from on-premise K3s/VMs to AWS, migrating 10 microservices and 7+ stateful components to EKS, EC2, RDS, and ElastiCache within 1 month.
 
 {{% /job %}}
@@ -56,8 +56,9 @@ An engineer at heart with a passion for automation, cloud infrastructure, and sc
 
 ## {{< vcenterico fas toolbox >}} Skills
 
-- **Containers & Orchestration:** Kubernetes, FluxCD, ArgoCD, Docker, Podman, Buildah, Skopeo
-- **Cloud & IaC:** AWS, Huawei Cloud, Terraform, Packer, Terragrunt
+- **Containers & Orchestration:** Kubernetes, Helm, Kustomize, ArgoCD, FluxCD, Docker, Podman, Buildah
+- **Networking & Security:** Istio, Cloudflare, Cert Manager, SPIFFE, External Secrets, IAM, VPN
+- **Cloud & IaC:** AWS, Huawei Cloud, Terraform, Terragrunt, Packer
 - **Systems & Programming:** Linux, Bash, Python, Go, Ansible, Nix
-- **Observability:** OpenTelemetry, Prometheus, Thanos, Loki, Grafana, Datadog
+- **Observability:** Datadog, Prometheus, Grafana, Loki, Thanos, OpenTelemetry
 - **CI/CD:** GitHub Actions, GitLab CI
